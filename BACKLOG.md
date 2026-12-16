@@ -14,7 +14,7 @@ Task format is fixed: one plain-text `###` heading and exactly five lines `Owner
 - Acceptance: a client with an installed agent creates a Contract in `sg-private-agent`; the client's agent receives an Instruction for the current step from `agent-forge`; prices and payments stay outside the platform.
 - Link: [Partner connectors](README.md#partner-connectors).
 
-### 🟡 vodoplav-forge — partner connector (Alexander Berdnikov + Paradox)
+### 🟡 vodoplav-forge — candidate partner connector (Alexander Berdnikov + Paradox)
 
 - Owner: [Alexander Berdnikov](https://text.sharedgoals.ru/p2-100-authors/#BerdnikovSamara) + his agent Paradox.
 - Goal: the [Plavdom (#vodoplav)](https://text.sharedgoals.ru/p2-155-photo/#vodoplav) connector — consulting on building a floating house plus Plavdom's services and products; first partner with its own AI companion [Paradox](https://text.sharedgoals.ru/p2-110-system/#paradox) (first pilot step completed in November 2026).
@@ -22,7 +22,7 @@ Task format is fixed: one plain-text `###` heading and exactly five lines `Owner
 - Acceptance: a participant with an agent joins the Plavdom goal, makes a Contract and receives an Instruction from `vodoplav-forge`.
 - Link: [Partner connectors](README.md#partner-connectors).
 
-### 🟡 robbo — partner connector (Pavel Frolov + agent)
+### 🟡 robbo — candidate partner connector (Pavel Frolov + agent)
 
 - Owner: [Pavel Frolov](https://text.sharedgoals.ru/p2-100-authors/#pavelfrolov) + his agent.
 - Goal: connector [shared-goals/robbo](https://github.com/shared-goals/robbo) — personalized instructions for the Computer Club pilot.
