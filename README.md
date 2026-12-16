@@ -1,6 +1,6 @@
 # Shared Goals — Product Requirements Document
 
-**Version:** 2.4 · **Status:** 🟡 In progress · **Language:** English
+**Version:** 2.5 · **Status:** 🟡 In progress · **Language:** English
 
 ## Source and main idea
 
@@ -48,7 +48,6 @@ Active and candidate partner connectors — their owners, concrete goals, next s
 flowchart LR
     Human(["Human / User"]) <--> Agent["AI Companion<br/><small>Hermes</small>"]
     Agent <--> Skill["Agent skill<br/><small>shared-goals</small>"]
-    Agent <--> MCP["MCP"]
 
     subgraph Obsidian["Obsidian"]
         subgraph Public["Public vault (Manifest) · Markdown"]
@@ -68,16 +67,16 @@ flowchart LR
     Agent <--> PubDocs
     Agent <--> Compass
     Agent <--> Hindsight
-    Skill <--> Instance["Platform instance"]
-    Instance <--> MCP
-    MCP <--> Connectors["Partner connectors"]
+    Skill <--> Instance["SharedGoals server instance"]
+    Agent <--> Connectors["Partner connectors<br/><small>MCP</small>"]
+    Instance <--> Connectors
 
     classDef tool fill:none,stroke:#64748b,stroke-width:2px,stroke-dasharray: 5 5,color:#334155
     classDef context fill:#eef2ff,stroke:#6366f1,color:#312e81
     classDef core fill:#ecfdf5,stroke:#10b981,color:#064e3b
     class Obsidian tool
     class Public,Private context
-    class Human,Agent,Skill,MCP,PubDocs,Forge,Compass,Hindsight,Instance,Connectors core
+    class Human,Agent,Skill,PubDocs,Forge,Compass,Hindsight,Instance,Connectors core
 ```
 
 | Component | What it is | Links |
@@ -85,13 +84,12 @@ flowchart LR
 | **Human / User** | Sets intentions, approves actions, and reflects on [Moments of Happiness](https://text.sharedgoals.ru/p1-010-happiness/#moments_of_happiness) | [Happiness model](https://text.sharedgoals.ru/p1-010-happiness/#happiness_model) |
 | **AI Companion (Agent)** | Personal assistant — in particular [Hermes](https://text.sharedgoals.ru/p2-180-sharedgoals/#agent_guardrails), running on a personal machine or self-hosted inference ([Thunder Forge](https://github.com/shared-goals/thunder-forge)) — that frees time from routine and acts as the human's interface to Shared Goals | [AI companions](https://text.sharedgoals.ru/p2-160-routine/#smart_assistants) · [Harness](https://text.sharedgoals.ru/p2-180-sharedgoals/#agent_harness) · [Create a companion](https://text.sharedgoals.ru/p2-180-sharedgoals/#agent_guardrails) · [Self-hosted inference](https://text.sharedgoals.ru/p2-185-programming/#vibe_thunder_forge) |
 | **Agent skill** | Separate capability pack that teaches a companion how to talk to Shared Goals and sync the private planning notebook | [Agent skills](https://text.sharedgoals.ru/p2-160-routine/#agent_skills) · [shared-goals/skill](https://github.com/shared-goals/skill) |
-| **MCP** | Model Context Protocol — the open interface connecting agents and the platform to external tools and partner services | [MCP](https://text.sharedgoals.ru/p2-160-routine/#mcp) |
 | **Public vault (Manifest)** | A user's public [Markdown](https://text.sharedgoals.ru/p2-200-text/#markdown) manifest — worldview and essays edited in [Obsidian](https://text.sharedgoals.ru/p2-200-text/#obsidian) (reference reusable Public vault: [bongiozzo/whattodo](https://github.com/bongiozzo/whattodo), forkable as any user's own); never used as a private working notebook | [Markdown](https://text.sharedgoals.ru/p2-200-text/#markdown) · [Obsidian](https://text.sharedgoals.ru/p2-200-text/#obsidian) · [Text Forge](https://text.sharedgoals.ru/p2-200-text/#text_forge) |
 | **Text Forge** | Tooling that publishes a public Markdown vault as a website or book and projects its facts into memory | [Text Forge](https://text.sharedgoals.ru/p2-200-text/#text_forge) · [shared-goals/text-forge](https://github.com/shared-goals/text-forge) |
 | **Private vault** | Personal [Markdown](https://text.sharedgoals.ru/p2-200-text/#markdown) notes and `Compass.md` (the daily planning base for joined goals and quick tasks), edited in [Obsidian](https://text.sharedgoals.ru/p2-200-text/#obsidian); never published | [Markdown](https://text.sharedgoals.ru/p2-200-text/#markdown) · [Obsidian](https://text.sharedgoals.ru/p2-200-text/#obsidian) |
 | **Memory (Hindsight)** | Long-term cross-session memory with two layers: public weighted facts from the public text and private session facts from companion conversations | [Hindsight in the Text](https://text.sharedgoals.ru/p2-185-programming/#vibe_text) · [Collective superintelligence](https://text.sharedgoals.ru/p2-180-sharedgoals/#ai_tool) |
-| **Platform instance** | Shared backend storing goals, contracts, commits and anonymous community statistics | [Shared Goals](https://text.sharedgoals.ru/p2-180-sharedgoals/#shared_goals) · [shared-goals/instance](https://github.com/shared-goals/instance) |
-| **Partner connectors** | Expert-run MCP services delivering current-step advice and Instructions | [Partner connectors](#partner-connectors) · [BACKLOG.md](BACKLOG.md) |
+| **SharedGoals server instance (Platform instance)** | Shared backend storing goals, contracts, commits and anonymous community statistics | [Shared Goals](https://text.sharedgoals.ru/p2-180-sharedgoals/#shared_goals) · [shared-goals/instance](https://github.com/shared-goals/instance) |
+| **Partner connectors (MCP)** | Expert-run [Model Context Protocol (MCP)](https://text.sharedgoals.ru/p2-160-routine/#mcp) services delivering current-step advice and Instructions to agents and the server instance | [MCP in the Text](https://text.sharedgoals.ru/p2-160-routine/#mcp) · [Partner connectors](#partner-connectors) · [Active & candidate connectors (BACKLOG)](BACKLOG.md) |
 
 ## How we build
 

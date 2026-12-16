@@ -9,7 +9,7 @@ Task format is fixed: one plain-text `###` heading and exactly five lines `Owner
 ### 🟡 agent-forge — partner connector (bongiozzo + Shag)
 
 - Owner: [Sergey Polyakov (bongiozzo)](https://text.sharedgoals.ru/p2-100-authors/#bongiozzo) + his agent Shag.
-- Goal: launch `agent-forge`, the MCP connector for the goal `sg-private-agent` «Adopt a Private AI Companion» for small-business owners automating routine work in private infrastructure: consulting on Hermes, local inference, MCP and vibe-coding (pay-if-happy, Free Walking Tour; reference rate 5–10k ₽/h, not a tariff) + optional fixed hardware rent (Mac Studio 64–128 GB, 20–30k ₽/month).
+- Goal: launch `agent-forge`, the MCP connector for the goal `sg-private-agent` «[Adopt a Private AI Companion](https://text.sharedgoals.ru/p2-180-sharedgoals/#agent_guardrails)» for owners of small businesses handling confidential data (private clinics, law firms, accounting practices, NDA engineering/IT studios) who want agent automation but cannot use public services or cloud inference: consulting on Hermes, local inference, MCP and vibe-coding (pay-if-happy, Free Walking Tour; reference rate 5–10k ₽/h, not a tariff) + optional fixed hardware rent (Mac Studio 64–128 GB, 20–30k ₽/month).
 - Next step: guide the first client along the whole path — install an agent (first step outside the platform), join the goal, make a Contract, receive an Instruction through the connector.
 - Acceptance: a client with an installed agent creates a Contract in `sg-private-agent`; the client's agent receives an Instruction for the current step from `agent-forge`; prices and payments stay outside the platform.
 - Link: [Partner connectors](README.md#partner-connectors).
