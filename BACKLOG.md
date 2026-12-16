@@ -1,65 +1,47 @@
-# BACKLOG.md — Открытые вопросы и задачи
+# BACKLOG — priority tasks
 
-Активные задачи для проработки PRD. Закрытые вопросы → `HISTORY.md`.
+The open tasks of Shared Goals: one partner connector per task. Every task has an owner (a person + an agent), a goal, a next step and acceptance criteria written first ([TDD](https://text.sharedgoals.ru/p2-185-programming/#tdd)). Closed tasks and decisions → [HISTORY.md](HISTORY.md).
 
----
+Task format is fixed: one plain-text `###` heading and exactly five lines `Owner / Goal / Next step / Acceptance / Link`; the `Owner` line carries the single link to the Text's authors chapter. The Daily Compass area `sg-prd` builds its status from this shape.
 
-## Приоритетные задачи
+## Priority tasks
 
-### 🔴 Partner service — кто первый партнёр?
+### 🟡 agent-forge — partner connector (bongiozzo + Shag)
 
-**Контекст (из Текста, коммит c53f1d2):** MVP строится вокруг одной цели, которую **предлагает сам Партнёр**. Партнёр определяет целевую группу и тип цели, предоставляет Instructions.
+- Owner: [Sergey Polyakov (bongiozzo)](https://text.sharedgoals.ru/p2-100-authors/#bongiozzo) + his agent Shag.
+- Goal: launch `agent-forge`, the MCP connector for the goal `sg-private-agent` «Adopt a Private AI Companion» for small-business owners automating routine work in private infrastructure: consulting on Hermes, local inference, MCP and vibe-coding (pay-if-happy, Free Walking Tour; reference rate 5–10k ₽/h, not a tariff) + optional fixed hardware rent (Mac Studio 64–128 GB, 20–30k ₽/month).
+- Next step: guide the first client along the whole path — install an agent (first step outside the platform), join the goal, make a Contract, receive an Instruction through the connector.
+- Acceptance: a client with an installed agent creates a Contract in `sg-private-agent`; the client's agent receives an Instruction for the current step from `agent-forge`; prices and payments stay outside the platform.
+- Link: [Partner connectors](README.md#partner-connectors).
 
-**Уточнение из Текста (коммит a613a87):** «цель и участников MVP определит Партнёр, которого нужно выбрать» — выбор конкретного Партнёра является **критическим шагом перед MVP**. Пример — «ребята, желающие создать свой компьютерный клуб» — это конкретный сценарий для молодой аудитории. Партнёр = франшиза или эксперт в этой области.
+### 🟡 vodoplav-forge — partner connector (Alexander Berdnikov + Paradox)
 
-**Обновление (коммит `3a7fea1`):** В Тексте появился конкретный кандидат-сценарий — водный отдых / #vodoplav (Александр Бердников, создатель плавдома). Указан как пример Партнёра с Инструкциями для желающих проводить время на воде.
+- Owner: [Alexander Berdnikov](https://text.sharedgoals.ru/p2-100-authors/#BerdnikovSamara) + his agent Paradox.
+- Goal: the [Plavdom (#vodoplav)](https://text.sharedgoals.ru/p2-155-photo/#vodoplav) connector — consulting on building a floating house plus Plavdom's services and products; first partner with its own AI companion [Paradox](https://text.sharedgoals.ru/p2-110-system/#paradox) (first pilot step completed in November 2026).
+- Next step: agree with Alexander on the goal and the pilot format after the first step with Paradox.
+- Acceptance: a participant with an agent joins the Plavdom goal, makes a Contract and receives an Instruction from `vodoplav-forge`.
+- Link: [Partner connectors](README.md#partner-connectors).
 
-**Вопрос к Сергею:** Кто конкретно стоит за #vodoplav? Это реальный человек / организация, готовая стать первым Партнёром MVP?
+### 🟡 robbo — partner connector (Pavel Frolov + agent)
 
-*[уточняется у Сергея]*
+- Owner: [Pavel Frolov](https://text.sharedgoals.ru/p2-100-authors/#pavelfrolov) + his agent.
+- Goal: connector [shared-goals/robbo](https://github.com/shared-goals/robbo) — personalized instructions for the Computer Club pilot.
+- Next step: connect the connector to the instance and run the «join → Contract → Instruction» scenario on the computer-club goal.
+- Acceptance: a participant's agent receives step-by-step Instructions from `robbo` for the participant's role in the club; the subscription is formalized outside the platform.
+- Link: [Partner connectors](README.md#partner-connectors).
 
+### 🟡 hos-forge — candidate partner connector (Vladimir Andreev + agent)
 
+- Owner: [Vladimir Andreev](https://text.sharedgoals.ru/p2-100-authors/#andreevvs) + his agent.
+- Goal: a connector for developing oneself to levels L5–L6 of HOS (Happiness Operating System) — canon [Andreevvs/HOS](https://github.com/Andreevvs/HOS), book [Andreevvs/HOS_whattodo](https://github.com/Andreevvs/HOS_whattodo) built on the public text structure and text-forge.
+- Next step: agree with Vladimir Andreev on the goal name, the level range and the connector format; create the repository.
+- Acceptance: the HOS goal is listed in the catalog; a participant with an agent makes a Contract and receives an Instruction from `hos-forge` for passing the next crisis.
+- Link: [Partner connectors](README.md#partner-connectors).
 
-### 🟡 Goal Discovery — сдвинут в post-MVP
+### 🟡 pm-forge — candidate partner connector (Anton Lukashev + Chez)
 
-**Коммит:** `4eef113`  
-**Цитата:** «Механизм обнаружения (Goal Discovery) для присоединения и создания целей будет реализован после первичного накопления данных в рамках пилота»
-
-**Статус:** post-MVP v1. Технические вопросы (ембеддингс vs таксономия) актуальны для v2.
-
----
-
-### 🟡 Наследование атрибутов при создании дочерней/аналогичной цели
-
-**Коммит:** `87ce006`  
-**Цитата:** «проверки, распределение требуемых навыков и другие атрибуты могут быть легко унаследованы и перенесены»
-
-**Вопрос:** Наследование — это:
-- (a) Автоматическое копирование атрибутов с возможностью редактирования?
-- (b) Живая ссылка (override pattern), где дочерняя цель наследует изменения родителя?
-- (c) Что-то иное?
-
-Это влияет на data-model-spec.md и архитектуру модели данных.
-
----
-
-## Feedback от Сергея
-
-### Апрель 2026
-- Один персонаж MVP: молодые люди в начале жизненного пути (digital-native, поиск призвания)
-- PRD разнести на файлы: README (MVP, EN), BACKLOG, HISTORY, RESEARCH ✅
-- Диаграммы: логическая, компонентная, физическая ✅
-- README на английском; остальные на русском ✅
-- Омниканальность: USER.id = UUID, telegram_id/vk_id/max_id как атрибуты ✅
-- Instructions — в MVP scope, не post-MVP ✅
-- Монетизация через Instructions — не anti-goal ✅
-- Telegram Bot убрать из MVP scope — достаточно SKILL, мессенджер-интеграции могут не входить в MVP ✅ *applied 2026-04-21*
-- `telegram` репозиторий — не входит в MVP ✅ *applied 2026-04-21*
-- Goal Discovery — post-MVP v1 (4eef113) ✅ *applied 2026-04-21*
-- Shared Goals — open harness для коллективного человеческого интеллекта (обновлена формулировка) ✅ *applied 2026-04-21*
-- Пример Партнёра #vodoplav — добавлен в Section 4.4 ✅ *applied 2026-04-21*
-- Goal Discovery: примеры верхнеуровневых целей (Education, Travel) ― уточнены ✅ *applied 2026-04-21*
-
-### Март 2026
-- Критерии публичных целей — нужны примеры и тест-вопросы ✅ *в README*
-- Открытые вопросы — закрыть что уже имеет ответы ✅ *в HISTORY*
+- Owner: [Anton Lukashev](https://text.sharedgoals.ru/p2-100-authors/#gnezim) + his agent Chez.
+- Goal: to be defined with the owner.
+- Next step: agree with Anton Lukashev on the goal and the connector format; create the repository.
+- Acceptance: a participant with an agent makes a Contract in the goal served by `pm-forge` and receives an Instruction from it.
+- Link: [Partner connectors](README.md#partner-connectors).
