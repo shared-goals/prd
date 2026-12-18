@@ -2,7 +2,7 @@
 """Validate PRD document contracts.
 
 Checks that work in a fresh clone:
-- BACKLOG.md has only '## Priority tasks' and keeps the task shape Daily Compass parses;
+- BACKLOG.md has '## Priority tasks' and '## Roadmap' and keeps the task shape Daily Compass parses;
 - relative Markdown links and local '#anchor' links point to existing files and headings;
 - README.md keeps the canonical '## Shared Goals Repository Map' heading;
 - no document references removed files.
@@ -51,11 +51,14 @@ def collect_anchors(path: Path) -> set[str]:
 def check_backlog() -> list[str]:
     text = (ROOT / "BACKLOG.md").read_text(encoding="utf-8")
     h2s = re.findall(r"(?m)^##\s+(.+?)\s*$", text)
-    if h2s != ["Priority tasks"]:
-        return [f"BACKLOG.md must have only '## Priority tasks', found: {h2s}"]
+    if h2s != ["Priority tasks", "Roadmap"]:
+        return [
+            f"BACKLOG.md must have exactly '## Priority tasks' and '## Roadmap', found: {h2s}"
+        ]
     start = re.search(r"^##\s+Priority tasks\s*$", text, flags=re.M)
-    assert start is not None
-    block = text[start.end() :]
+    roadmap_start = re.search(r"^##\s+Roadmap\s*$", text, flags=re.M)
+    assert start is not None and roadmap_start is not None
+    block = text[start.end() : roadmap_start.start()]
     errors: list[str] = []
     tasks = [s for s in re.split(r"(?m)^###\s+", block) if s.strip()]
     if not tasks:
@@ -71,6 +74,14 @@ def check_backlog() -> list[str]:
         extra = [line for line in body if not any(line.startswith(p) for p in TASK_LINES)]
         if extra:
             errors.append(f"task '{title}' has lines outside the five-line format")
+    roadmap = [
+        line for line in text[roadmap_start.end() :].splitlines() if line.strip()
+    ]
+    if not roadmap:
+        errors.append("BACKLOG.md has no lines under '## Roadmap'")
+    for line in roadmap:
+        if not re.match(r"^- \S.+", line) or "](#" in line:
+            errors.append(f"roadmap line must be one plain '- ' line: '{line}'")
     return errors
 
 

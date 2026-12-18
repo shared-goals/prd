@@ -1,6 +1,6 @@
-# BACKLOG — priority tasks
+# BACKLOG — priority tasks and roadmap
 
-The open tasks of Shared Goals: one partner connector per task. Every task has an owner (a person + an agent), a goal, a next step and acceptance criteria written first ([TDD](https://text.sharedgoals.ru/p2-185-programming/#tdd)). Closed tasks and decisions → [HISTORY.md](HISTORY.md).
+The open tasks and deferred steps of Shared Goals. Every priority task is one partner connector with an owner (a person + an agent), a goal, a next step and acceptance criteria written first ([TDD](https://text.sharedgoals.ru/p2-185-programming/#tdd)). Closed tasks and decisions → [HISTORY.md](HISTORY.md).
 
 Task format is fixed: one plain-text `###` heading and exactly five lines `Owner / Goal / Next step / Acceptance / Link`; the `Owner` line carries the single link to the Text's authors chapter. The Daily Compass area `sg-prd` builds its status from this shape.
 
@@ -9,9 +9,9 @@ Task format is fixed: one plain-text `###` heading and exactly five lines `Owner
 ### 🟡 agent-forge — partner connector (bongiozzo + Shag)
 
 - Owner: [Sergey Polyakov (bongiozzo)](https://text.sharedgoals.ru/p2-100-authors/#bongiozzo) + his agent Shag.
-- Goal: launch `agent-forge`, the MCP connector for the goal `sg-private-agent` «[Adopt a Private AI Companion](https://text.sharedgoals.ru/p2-180-sharedgoals/#agent_guardrails)» for owners of small businesses handling confidential data (private clinics, law firms, accounting practices, NDA engineering/IT studios) who want agent automation but cannot use public services or cloud inference: consulting on Hermes, local inference, MCP and vibe-coding (pay-if-happy, Free Walking Tour; reference rate 5–10k ₽/h, not a tariff) + optional fixed hardware rent (Mac Studio 64–128 GB, 20–30k ₽/month).
-- Next step: guide the first client along the whole path — install an agent (first step outside the platform), join the goal, make a Contract, receive an Instruction through the connector.
-- Acceptance: a client with an installed agent creates a Contract in `sg-private-agent`; the client's agent receives an Instruction for the current step from `agent-forge`; prices and payments stay outside the platform.
+- Goal: launch `agent-forge`, the MCP connector for the goal `sg-adoption` «[Adopt Shared Goals](https://text.sharedgoals.ru/p2-180-sharedgoals/#agent_guardrails)» for owners of small businesses handling confidential data (private clinics, law firms, accounting practices, NDA engineering/IT studios) who want agent automation but cannot use public services or cloud inference: consulting on Hermes, local inference, MCP and vibe-coding (pay-if-happy, Free Walking Tour; reference rate 5–10k ₽/h, not a tariff) + optional fixed hardware rent (Mac Studio 64–128 GB, 20–30k ₽/month).
+- Next step: guide the first member along the whole path — install an agent (first step outside the platform), join two goals (`sg-adoption`, `sg-wtd-writing`), subscribe to the connector, receive an Instruction that the partner approves before sending.
+- Acceptance: a member with an installed agent subscribes from a Hermes session or the Compass; the partner's agent drafts an Instruction from the member's Commits, the partner's owner approves it, and the member's agent receives it through the instance; the member's Commit refers to that Instruction; prices and payments stay outside the platform.
 - Link: [Partner connectors](README.md#partner-connectors).
 
 ### 🟡 vodoplav-forge — candidate partner connector (Alexander Berdnikov + Paradox)
@@ -45,3 +45,7 @@ Task format is fixed: one plain-text `###` heading and exactly five lines `Owner
 - Next step: agree with Anton Lukashev on the goal and the connector format; create the repository.
 - Acceptance: a participant with an agent makes a Contract in the goal served by `pm-forge` and receives an Instruction from it.
 - Link: [Partner connectors](README.md#partner-connectors).
+
+## Roadmap
+
+- A2A channel between a member's agent and a partner's agent, with the exchange recorded in the instance.
