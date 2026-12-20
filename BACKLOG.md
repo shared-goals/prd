@@ -25,7 +25,7 @@ Task format is fixed: one plain-text `###` heading and exactly five lines `Owner
 ### 🟡 robbo — candidate partner connector (Pavel Frolov + agent)
 
 - Owner: [Pavel Frolov](https://text.sharedgoals.ru/p2-100-authors/#pavelfrolov) + his agent.
-- Goal: connector [shared-goals/robbo](https://github.com/shared-goals/robbo) — personalized instructions for the Computer Club pilot.
+- Goal: connector `robbo` — personalized instructions for the Robbo Club pilot, built like every partner connector on the skill repository's client code with a local configuration.
 - Next step: connect the connector to the instance and run the «join → Contract → Instruction» scenario on the computer-club goal.
 - Acceptance: a participant's agent receives step-by-step Instructions from `robbo` for the participant's role in the club; the subscription is formalized outside the platform.
 - Link: [Partner connectors](README.md#partner-connectors).

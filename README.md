@@ -36,9 +36,9 @@ flowchart LR
 
 ## Partner connectors
 
-A partner connector is an expert-run [MCP](https://text.sharedgoals.ru/p2-160-routine/#mcp) service that delivers an [Action Plan](https://text.sharedgoals.ru/p2-180-sharedgoals/#entity_instruction) directly to a participant's companion. The participant's agent joins a goal, shares the participant's vision and Contract, chooses a partner, and receives concrete guidance for the current step — working like a personal service desk under human control.
+A partner connector is an expert-run service that delivers an [Action Plan](https://text.sharedgoals.ru/p2-180-sharedgoals/#entity_instruction) directly to a participant's companion. Every partner connector is built on the client code of the [skill](https://github.com/shared-goals/skill) bound to the platform's official API; each partner adds its own local configuration, prompts and enhancements. The participant's agent joins a goal, shares the participant's vision and Contract, chooses a partner, and receives concrete guidance for the current step — working like a personal service desk under human control.
 
-Terms, subscriptions and payments live entirely in the partner agreement outside Shared Goals. The platform stores no prices and processes no payments; it only marks paid advice as requiring a partner subscription.
+Terms, subscriptions and payments live entirely in the partner agreement outside Shared Goals. The platform stores no prices and processes no payments; it only records which participant's Contract is linked to which partner.
 
 Active and candidate partner connectors — their owners, concrete goals, next steps and acceptance criteria — are tracked in [BACKLOG.md](BACKLOG.md).
 
