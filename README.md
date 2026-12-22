@@ -97,7 +97,7 @@ Shared Goals is built in the open ([Open Source](https://text.sharedgoals.ru/p2-
 
 ## MVP scope and anti-goals
 
-- One target group and one goal type per pilot partner; partner Instructions delivered through its connector.
+- One target group and one or more goals per pilot partner; partner Instructions delivered through its connector.
 - Companion interaction through the Shared Goals skill is sufficient; messenger bots and proactive goal discovery are post-MVP.
 - The public website is read-only: goals and anonymous statistics only.
 - Private notes stay in the user's private vault and are never uploaded to the backend.
