@@ -49,3 +49,4 @@ Task format is fixed: one plain-text `###` heading and exactly five lines `Owner
 ## Roadmap
 
 - A2A channel between a member's agent and a partner's agent, with the exchange recorded in the instance.
+- The suite for the person's computer: one install script that sets up Obsidian with `Compass.md`, the `sg` command and Text Forge, with a personal text as an optional whattodo fork.
